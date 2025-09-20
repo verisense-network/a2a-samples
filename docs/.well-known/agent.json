@@ -1,0 +1,29 @@
+{
+  "name": "VeriAI",
+  "description": "VeriAI is a decentralized AI agent that helps the Verisense community navigate on-chain opportunities, interact with agents, and access actionable insights—all while keeping privacy and decentralization intact.",
+  "icon": "https://verisense.net/wp-content/uploads/2023/01/Verisense-Logo.png",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mubarak Ismail",
+    "contact": "mailto:moubeey20@gmail.com",
+    "website": "https://verisense.io"
+  },
+  "capabilities": [
+    {
+      "type": "chat",
+      "description": "Engage the community with guidance, tips, and answers about Verisense and on-chain tools."
+    },
+    {
+      "type": "agent-support",
+      "description": "Assist users in connecting with other AI agents securely and efficiently."
+    },
+    {
+      "type": "insights",
+      "description": "Provide actionable insights about decentralized applications and community-driven projects."
+    }
+  ],
+  "endpoint": "https://Mallam22.github.io/veriAI/.well-known/agent.json",
+  "documentation": "https://verisense.io/docs/VeriAI",
+  "license": "MIT",
+  "tags": ["Verisense", "Web3", "AI"]
+}
